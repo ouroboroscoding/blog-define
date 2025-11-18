@@ -1,0 +1,11 @@
+{
+	"_id": {
+		"__type__": "tuuid",
+		"__optional__": true
+	},
+
+	"_created": {
+		"__type__": "timestamp",
+		"__optional__": true
+	}
+}

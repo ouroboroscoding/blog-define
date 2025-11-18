@@ -1,0 +1,42 @@
+{
+	"_id": {
+		"__type__": "tuuid",
+		"__optional__": true
+	},
+
+	"_created": {
+		"__type__": "timestamp",
+		"__optional__": true
+	},
+
+	"uploader": {
+		"__type__": "tuuid"
+	},
+
+	"filename": {
+		"__type__": "string",
+		"__maximum__": 128
+	},
+
+	"mime": {
+		"__type__": "string",
+		"__maximum__": 32
+	},
+
+	"length": {
+		"__type__": "uint"
+	},
+
+	"image": {
+		"__optional__": true,
+		"resolution": {
+			"width": { "__type__": "uint" },
+			"height": { "__type__": "uint" }
+		},
+		"thumbnails": {
+			"__array__" : "unique",
+			"__type__": "string",
+			"__regex__": "^(?:source|[cf][1-9]\\d*x[1-9]\\d*)$"
+		}
+	}
+}

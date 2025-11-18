@@ -1,0 +1,45 @@
+{
+	"_id": {
+		"__type__": "tuuid",
+		"__optional__": true
+	},
+
+	"_created": {
+		"__type__": "timestamp",
+		"__optional__": true
+	},
+
+	"_post": {
+		"__type__": "tuuid"
+	},
+
+	"_locale": {
+		"__type__": "string",
+		"__regex__": "^[a-z]{2}-[A-Z]{2}$"
+	},
+
+	"_ip": {
+		"__type__": "uint"
+	},
+
+	"_approved": {
+		"__type__": "bool",
+		"__optional__": true
+	},
+
+	"_comment": {
+		"__type__": "tuuid",
+		"__optional__": true
+	},
+
+	"name": {
+		"__type__": "string",
+		"__maximum__": 64,
+		"__optional__": true
+	},
+
+	"content": {
+		"__type__": "string",
+		"__maximum__": 500
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"_slug": {
+		"__type__": "string",
+		"__maximum__": 128,
+		"__regex__": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+	},
+
+	"_category": {
+		"__type__": "tuuid"
+	}
+}
